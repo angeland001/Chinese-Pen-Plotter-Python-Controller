@@ -157,7 +157,7 @@ def main():
         elif choice == '2':
             demo_all_shapes(plotter)
         elif choice == '3':
-            draw_spiral(plotter, 55, 55, 40, turns=5)
+            draw_spiral(plotter, 100, 100, 30, turns=5)
         elif choice == '4':
             draw_star(plotter, 55, 55, 40, 20, points=7)
         elif choice == '5':
